@@ -1,10 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "web",
+  "buildCommand": "rm -rf public && mkdir -p public && cp -r web/. public/ && cp web/landing.html public/index.html",
+  "outputDirectory": "public",
   "rewrites": [
-    { "source": "/", "destination": "/landing.html" },
     { "source": "/login", "destination": "/auth.html" },
     { "source": "/signup", "destination": "/auth.html" },
     { "source": "/reset", "destination": "/reset.html" },
